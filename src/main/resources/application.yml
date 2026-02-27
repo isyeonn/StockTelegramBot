@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: StockTelegramBot
+telegram:
+  bot:
+    name: ${BOT_NAME}
+    token: ${BOT_TOKEN}
+  auth:
+    allowed-id: ${MY_CHAT_ID}
+
+alpha:
+  vantage:
+    api:
+      key: ${ALPHA_VANTAGE_KEY}
+
+logging:
+  level:
+    app: INFO
+    web: WARN
